@@ -1,0 +1,30 @@
+{
+  "name": "reto-de-automatizaci-n-qa-frontend",
+  "version": "1.0.0",
+  "description": "Reto de Automatizacion QA Front End",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+
+    "chrome": "cross-env BROWSER=chromium cucumber-js",
+
+    "edge": "cross-env BROWSER=edge cucumber-js",
+
+    "firefox": "cross-env BROWSER=firefox cucumber-js",
+
+    "test:dev": "cross-env ENV=dev cucumber-js",
+
+    "test:qa": "cross-env ENV=qa cucumber-js",
+
+    "test:prod": "cross-env ENV=prod cucumber-js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^12.8.2",
+    "@playwright/test": "^1.59.1",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2"
+  }
+}
